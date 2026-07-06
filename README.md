@@ -1,4 +1,4 @@
-# project-title-prometheus-alert-manager-for
+# prometheus-alert-manager-for-Model-Performance-Alerts
 
 > Use case: Data Scientists need real-time alerts. Pain: Model accuracy drops unnoticed. Metric improves: Accuracy >95%, Slack alert triggers.
 
