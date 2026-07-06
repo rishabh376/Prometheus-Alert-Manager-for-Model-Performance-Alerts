@@ -1,0 +1,21 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: project-title-prometheus-alert-manager-for
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: project-title-prometheus-alert-manager-for
+  template:
+    metadata:
+      labels:
+        app: project-title-prometheus-alert-manager-for
+    spec:
+      containers:
+      - name: app
+        image: ghcr.io/example/project-title-prometheus-alert-manager-for:latest
+        ports:
+        - containerPort: 8080
+        livenessProbe: { httpGet: { path: /healthz, port: 8080 } }
+        readinessProbe: { httpGet: { path: /healthz, port: 8080 } }
